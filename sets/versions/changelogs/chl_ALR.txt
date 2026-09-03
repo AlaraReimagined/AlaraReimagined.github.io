@@ -1,4 +1,61 @@
-﻿VERSION 11 CHANGELOG
+﻿VERSION 12 CHANGELOG
+====================
+
+
+
+Surge of Sangrite
+rules_text: This spell can't be countered.
+You gain 1 life for each creature you control. Then Surge of Sangrite deals 3 damage to each creature. => This spell can't be countered.
+You gain 1 life for each creature you control. Surge of Sangrite deals 3 damage to each creature.
+
+Shrieking Strix
+rules_text: Flying
+[i]Metallurgy[/i] — When this artifact enters and whenever you cast an artifact spell, target player mills two cards.
+Spells you cast from anywhere other than your hand cost {1} less to cast. => Flying
+[i]Metallurgy[/i] — When this artifact enters and whenever you cast an artifact spell, target player mills three cards.
+Spells you cast from anywhere other than your hand cost {1} less to cast.
+
+Sedris, Grave Monarch
+rules_text: Discard a card: Exile target creature card from a graveyard. You may cast a copy of that spell. Activate only as a sorcery. [i](You still pay costs. The copy becomes a token.)[/i]
+Pay 1 life: Add one mana of any color. Spend this mana only to activate an ability of a card in your graveyard or to cast a spell from your graveyard or from exile. => Discard a card: Exile a creature card from a graveyard. You may cast a copy of that spell. Activate only as a sorcery. [i](You still pay costs. The copy becomes a token.)[/i]
+Pay 1 life: Add one mana of any color. This mana can't be spent to cast spells from your hand.
+
+Knight-Captain Wyhorn
+rules_text: Whenever a Knight you control attacks alone, choose one —
+• Tap or untap target creature.
+• Exile target creature with mana value 0.
+• Create a 1/1 white Soldier creature token. => Whenever a Knight you control attacks alone, choose one —
+• Untap it and create a 1/1 white Soldier creature token.
+• Tap target creature. If that creature has mana value 1 or less, exile it.
+
+Emperor of Undeath
+rules_text: Deathtouch
+Whenever a creature an opponent controls dies, exile it and you may pay 3 life. If you do, create a token that's a copy of the exiled card. => Deathtouch
+Whenever a nontoken creature an opponent controls dies, exile it and you may pay 3 life. If you do, create a token that's a copy of the exiled card.
+
+Qala, Nacatl Uniter
+rules_text: Haste, first strike
+Whenever Qala attacks alone, create a Qasali Pridemage token. [i](It's a 2/2 green and white Cat Wizard creature with exalted and “{1}, Sacrifice this creature: Destroy target artifact or enchantment.”)[/i] => First strike, haste
+Whenever Qala attacks alone, create a Qasali Pridemage token. [i](It's a {G}{W} 2/2 Cat Wizard creature with exalted and “{1}, Sacrifice this creature: Destroy target artifact or enchantment.”)[/i]
+
+Sarkhan, Dragons' Hunger
+rules_text: [i]Morbid[/i] — At the beginning of each end step, put a loyalty counter on Sarkhan if a creature died this turn.
+[0]: Create a 1/1 red Goblin creature token.
+[-3]: Create a 1/1 red and green Dragon creature token with flying and devour 2.
+[-X]: Target creature gains haste until end of turn. If it has mana value X, untap and gain control of it until end of turn. => [i]Morbid[/i] — At the beginning of each end step, put a loyalty counter on Sarkhan if a creature died this turn.
+[0]: Create a 1/1 red Goblin creature token.
+[0]: Target creature gains haste until end of turn. You may gain control of it until end of turn. If you do, untap it, and it deals damage to Sarkhan equal to its mana value.
+[-3]: Create a 1/1 red and green Dragon creature token with flying and devour 2.
+special_text: [i]Morbid[/i] — At the beginning of each end step, put a loyalty counter on Sarkhan if a creature died this turn.
+[0]: Create a 1/1 red Goblin creature token.
+[-3]: Create a 1/1 red and green Dragon creature token with flying and devour 2.
+[-X]: Target creature gains haste until end of turn. If it has mana value X, untap and gain control of it until end of turn. => [i]Morbid[/i] — At the beginning of each end step, put a loyalty counter on Sarkhan if a creature died this turn.
+[0]: Create a 1/1 red Goblin creature token.
+[0]: Target creature gains haste until end of turn. You may gain control of it until end of turn. If you do, untap it, and it deals damage to Sarkhan equal to its mana value.
+[-3]: Create a 1/1 red and green Dragon creature token with flying and devour 2.
+
+
+VERSION 11 CHANGELOG
 ====================
 
 No changes.
